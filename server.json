@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Judas-lab/b2b-public-data-mcp",
+  "title": "B2B Public Data & Regulatory MCP Suite",
+  "description": "Remote MCP tools for EU TED tenders, FDA 510k/recalls, NPI clinics, USAspending, and SEC EDGAR.",
+  "repository": {
+    "url": "https://github.com/Judas-lab/b2b-public-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=actors,docs,judaslabs/eu-ted-tenders-scraper,judaslabs/fda-510k-recalls-intelligence,judaslabs/nppes-npi-doctors-clinics-leads,judaslabs/usaspending-federal-contracts-scraper,judaslabs/sec-edgar-filings-insider-scraper"
+    }
+  ]
+}
