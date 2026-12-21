@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "judaslabs-b2b-data": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=actors,docs,judaslabs/eu-ted-tenders-scraper,judaslabs/fda-510k-recalls-intelligence,judaslabs/nppes-npi-doctors-clinics-leads,judaslabs/usaspending-federal-contracts-scraper,judaslabs/sec-edgar-filings-insider-scraper",
+      "description": "Official EU TED tenders, US FDA 510(k)/recalls, CMS NPPES doctor/clinic leads, USAspending federal contracts, and SEC EDGAR full-text filings."
+    }
+  }
+}
